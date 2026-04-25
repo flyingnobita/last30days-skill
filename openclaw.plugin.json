@@ -1,0 +1,8 @@
+{
+  "id": "last30days",
+  "kind": "tools",
+  "name": "Last 30 Days",
+  "description": "Research what people actually say about any topic in the last 30 days across Reddit, X, YouTube, TikTok, Hacker News, Polymarket, GitHub, and the web.",
+  "version": "3.1.1",
+  "skills": ["./skills"]
+}
